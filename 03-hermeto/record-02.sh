@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 mvn -f ../01-project/pom.xml -Dstyle.color=always \
-  test io.github.chains-project:maven-lockfile:5.18.4:generate -Dhermetic -DchecksumMode=local \
+  test io.github.chains-project:maven-lockfile:5.19.1:generate -Dhermetic -DchecksumMode=local \
   | tee generate.log
 
 rm -rf output
