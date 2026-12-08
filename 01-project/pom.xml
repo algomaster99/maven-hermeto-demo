@@ -34,7 +34,7 @@
 			<plugin>
 				<groupId>io.github.chains-project</groupId>
 				<artifactId>maven-lockfile</artifactId>
-				<version>5.18.4</version>
+				<version>5.19.1</version>
 			</plugin>
 		</plugins>
 	</build>

@@ -19,7 +19,7 @@ DEMO_PROMPT="${GREEN}➜ ${CYAN}\W ${COLOR_RESET}"
 clear
 
 p "# Create maven lockfile"
-p 'mvn -f ../01-project/pom.xml test io.github.chains-project:maven-lockfile:5.18.4:generate -Dhermetic -DchecksumMode=local'
+p 'mvn -f ../01-project/pom.xml test io.github.chains-project:maven-lockfile:5.19.1:generate -Dhermetic -DchecksumMode=local'
 cat generate.log
 
 p "# The artifact surefire resolved on the fly is now recorded"
